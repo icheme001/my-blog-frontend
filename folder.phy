@@ -1,0 +1,76 @@
+blog-platform/
+│
+├── backend/
+│   ├── src/
+│   │   ├── config/
+│   │   │   └── db.js
+│   │   │
+│   │   ├── controllers/
+│   │   │   ├── auth.controller.js
+│   │   │   ├── post.controller.js
+│   │   │   ├── comment.controller.js
+│   │   │   └── like.controller.js
+│   │   │
+│   │   ├── middleware/
+│   │   │   ├── auth.middleware.js
+│   │   │   ├── admin.middleware.js
+│   │   │   └── error.middleware.js
+│   │   │
+│   │   ├── routes/
+│   │   │   ├── auth.routes.js
+│   │   │   ├── post.routes.js
+│   │   │   ├── comment.routes.js
+│   │   │   └── like.routes.js
+│   │   │
+│   │   ├── utils/
+│   │   │   ├── generateSlug.js
+│   │   │   └── hashPassword.js
+│   │   │
+│   │   ├── app.js
+│   │   └── server.js
+│   │
+│   ├── .env
+│   ├── package.json
+│   └── README.md
+│
+├── frontend/
+│   ├── public/
+│   │   └── index.html
+│   │
+│   ├── src/
+│   │   ├── assets/
+│   │   │   └── images/
+│   │   │
+│   │   ├── components/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── PostCard.jsx
+│   │   │   ├── CommentSection.jsx
+│   │   │   ├── LikeButton.jsx
+│   │   │   └── RichTextEditor.jsx
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── Home.jsx
+│   │   │   ├── Post.jsx
+│   │   │   ├── Login.jsx
+│   │   │   ├── Register.jsx
+│   │   │   ├── AdminDashboard.jsx
+│   │   │   └── CreatePost.jsx
+│   │   │
+│   │   ├── services/
+│   │   │   └── api.js
+│   │   │
+│   │   ├── context/
+│   │   │   └── AuthContext.jsx
+│   │   │
+│   │   ├── styles/
+│   │   │   └── main.css
+│   │   │
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   ├── package.json
+│   └── README.md
+│
+└── database/
+    └── schema.sql
